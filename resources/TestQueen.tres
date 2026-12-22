@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="QueenBee" format=3 uid="uid://cdngmgsouxkuw"]
+
+[ext_resource type="Script" uid="uid://cpuhr1c8ep5xl" path="res://scripts/bees/queen_bee_res.gd" id="1_h8w1y"]
+
+[resource]
+script = ExtResource("1_h8w1y")
+metadata/_custom_type_script = "uid://cpuhr1c8ep5xl"

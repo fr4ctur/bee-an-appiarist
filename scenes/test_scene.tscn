@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://br5p068wk336s"]
+
+[ext_resource type="Script" uid="uid://b36un8pbl4q86" path="res://scripts/bees/bee_hive.gd" id="1_g7g4h"]
+
+[node name="Node2D" type="Node2D" unique_id=724505716]
+
+[node name="BeeHive" type="Node2D" parent="." unique_id=340701035 node_paths=PackedStringArray("testTarget")]
+script = ExtResource("1_g7g4h")
+testTarget = NodePath("../Target")
+metadata/_custom_type_script = "uid://b36un8pbl4q86"
+
+[node name="Target" type="Node2D" parent="." unique_id=1819575014]
+position = Vector2(420, 212)
